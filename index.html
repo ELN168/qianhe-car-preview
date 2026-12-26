@@ -1,0 +1,1793 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="千鶴車體洗車鍍膜網站提案樣板（AI示意圖）｜高雄市前鎮區民權二路352號｜精緻洗車、車體鍍膜、漆面美容、內裝清潔。價格與預約方式請洽店家。">
+  <meta name="theme-color" content="#121315">
+  <title>千鶴車體洗車鍍膜｜提案樣板・高雄市前鎮區</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-dark: #111214;
+      --bg-dark-elevated: #181A1D;
+      --bg-dark-card: #1C1E22;
+      --bg-light: #F4F0E8;
+      --bg-light-alt: #ECE6DA;
+      --bg-light-card: #FAF8F3;
+
+      --ink-on-dark: #F3EFE7;
+      --ink-on-dark-muted: #B8B2A6;
+      --ink-on-light: #16171A;
+      --ink-on-light-muted: #4C4943;
+
+      --accent-dark: #CBB082;
+      --accent-dark-hover: #DEC59A;
+      --accent-light: #765B30;
+      --accent-light-hover: #5D4724;
+
+      --line-dark: rgba(243, 239, 231, 0.14);
+      --line-dark-strong: rgba(203, 176, 130, 0.42);
+      --line-light: rgba(22, 23, 26, 0.14);
+      --line-light-strong: rgba(118, 91, 48, 0.36);
+
+      --font-serif: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+      --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+
+      --radius: 2px;
+      --container: 1240px;
+      --gutter: clamp(1.125rem, 3.6vw, 3rem);
+      --section-pad: clamp(3.75rem, 7.5vw, 6.75rem);
+      --header-offset: 76px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-dark);
+      color: var(--ink-on-dark);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: clamp(0.9375rem, 0.9rem + 0.18vw, 1.02rem);
+      line-height: 1.78;
+      color: var(--ink-on-dark);
+      background-color: var(--bg-dark);
+      overflow-x: clip;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent-dark);
+      outline-offset: 3px;
+    }
+
+    .surface-light :focus-visible {
+      outline-color: var(--accent-light);
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -120px;
+      left: 1rem;
+      z-index: 1000;
+      padding: 0.75rem 1.25rem;
+      background-color: var(--bg-light);
+      color: var(--ink-on-light);
+      border: 1px solid var(--accent-light);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      top: 1rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: var(--gutter);
+    }
+
+    /* Global Persistent Proposal Watermark */
+    .proposal-watermark {
+      position: fixed;
+      right: max(0.75rem, env(safe-area-inset-right));
+      bottom: max(0.75rem, env(safe-area-inset-bottom));
+      z-index: 900;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 0.85rem;
+      background-color: rgba(17, 18, 20, 0.92);
+      color: var(--accent-dark);
+      border: 1px solid var(--accent-dark);
+      border-radius: var(--radius);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      line-height: 1.2;
+      pointer-events: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.36);
+      backdrop-filter: blur(6px);
+    }
+
+    .proposal-watermark::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      background-color: var(--accent-dark);
+      flex-shrink: 0;
+    }
+
+    /* Top Proposal Strip */
+    .proposal-strip {
+      background-color: #0B0C0E;
+      border-bottom: 1px solid var(--line-dark);
+      color: var(--ink-on-dark-muted);
+      font-size: 0.78rem;
+      letter-spacing: 0.06em;
+    }
+
+    .proposal-strip__inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.35rem 1.25rem;
+      padding-block: 0.5rem;
+    }
+
+    .proposal-strip strong {
+      color: var(--accent-dark);
+      font-weight: 600;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 500;
+      background-color: rgba(17, 18, 20, 0.94);
+      border-bottom: 1px solid var(--line-dark);
+      backdrop-filter: blur(10px);
+    }
+
+    .site-header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      min-height: 68px;
+      padding-block: 0.45rem;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: 44px;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .brand-link__name {
+      font-family: var(--font-serif);
+      font-size: clamp(1.05rem, 1rem + 0.35vw, 1.25rem);
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      line-height: 1.2;
+      color: var(--ink-on-dark);
+    }
+
+    .brand-link__sub {
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent-dark);
+      margin-top: 0.15rem;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+
+    .site-nav__list {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 0.15rem 0.25rem;
+    }
+
+    .site-nav__link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0.5rem 0.72rem;
+      font-size: 0.875rem;
+      letter-spacing: 0.08em;
+      text-decoration: none;
+      color: var(--ink-on-dark-muted);
+      transition: color 0.2s ease;
+    }
+
+    .site-nav__link:hover {
+      color: var(--ink-on-dark);
+    }
+
+    .site-nav__cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0.5rem 1.05rem;
+      margin-left: 0.45rem;
+      border: 1px solid var(--line-dark-strong);
+      border-radius: var(--radius);
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-decoration: none;
+      color: var(--accent-dark);
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .site-nav__cta:hover {
+      background-color: var(--accent-dark);
+      color: var(--bg-dark);
+      border-color: var(--accent-dark);
+    }
+
+    /* Typography & Section Helpers */
+    section[id] {
+      scroll-margin-top: var(--header-offset);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent-dark);
+      margin: 0 0 1rem;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background-color: currentColor;
+      flex-shrink: 0;
+    }
+
+    .surface-light .eyebrow {
+      color: var(--accent-light);
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 1.5rem 3rem;
+      align-items: end;
+      padding-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
+      border-bottom: 1px solid var(--line-dark);
+      margin-bottom: clamp(2rem, 4vw, 3.25rem);
+    }
+
+    .surface-light .section-head {
+      border-bottom-color: var(--line-light);
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 1.35rem + 1.8vw, 2.85rem);
+      font-weight: 500;
+      line-height: 1.24;
+      letter-spacing: 0.06em;
+      margin: 0;
+    }
+
+    .section-lead {
+      margin: 0;
+      color: var(--ink-on-dark-muted);
+      max-width: 48ch;
+    }
+
+    .surface-light .section-lead {
+      color: var(--ink-on-light-muted);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      min-height: 48px;
+      min-width: 44px;
+      padding: 0.75rem 1.55rem;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      font-size: 0.92rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn--primary {
+      background-color: var(--accent-dark);
+      color: var(--bg-dark);
+      border-color: var(--accent-dark);
+    }
+
+    .btn--primary:hover {
+      background-color: var(--accent-dark-hover);
+      border-color: var(--accent-dark-hover);
+    }
+
+    .btn--ghost-dark {
+      background-color: transparent;
+      color: var(--ink-on-dark);
+      border-color: var(--line-dark);
+    }
+
+    .btn--ghost-dark:hover {
+      border-color: var(--accent-dark);
+      color: var(--accent-dark);
+    }
+
+    .btn--light-primary {
+      background-color: var(--ink-on-light);
+      color: var(--bg-light);
+      border-color: var(--ink-on-light);
+    }
+
+    .btn--light-primary:hover {
+      background-color: var(--accent-light);
+      border-color: var(--accent-light);
+      color: #FFFFFF;
+    }
+
+    .icon {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    /* Media Frame + Mandatory Proposal Caption */
+    .media-frame {
+      margin: 0;
+      border: 1px solid var(--line-dark);
+      background-color: var(--bg-dark-elevated);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .surface-light .media-frame {
+      border-color: var(--line-light);
+      background-color: var(--bg-light-card);
+    }
+
+    .media-box {
+      position: relative;
+      overflow: hidden;
+      background-color: #1A1C1F;
+    }
+
+    .media-box--hero {
+      aspect-ratio: 16 / 10;
+    }
+
+    .media-box--editorial {
+      aspect-ratio: 4 / 3;
+    }
+
+    .media-box--stage {
+      aspect-ratio: 16 / 10;
+    }
+
+    .media-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .media-tag {
+      position: absolute;
+      top: 0.75rem;
+      left: 0.75rem;
+      padding: 0.3rem 0.6rem;
+      background-color: rgba(17, 18, 20, 0.86);
+      color: var(--accent-dark);
+      border: 1px solid var(--line-dark-strong);
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      line-height: 1.2;
+      pointer-events: none;
+    }
+
+    .media-caption {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.35rem 0.75rem;
+      padding: 0.8rem 1rem;
+      border-top: 1px solid var(--line-dark);
+      font-size: 0.8rem;
+      line-height: 1.55;
+      color: var(--ink-on-dark-muted);
+    }
+
+    .surface-light .media-caption {
+      border-top-color: var(--line-light);
+      color: var(--ink-on-light-muted);
+    }
+
+    .caption-badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      color: var(--accent-dark);
+      white-space: nowrap;
+    }
+
+    .surface-light .caption-badge {
+      color: var(--accent-light);
+    }
+
+    /* Hero */
+    .hero {
+      padding-block: clamp(2.5rem, 5.5vw, 4.75rem) clamp(3rem, 6vw, 5.5rem);
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .hero__grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+      gap: clamp(2rem, 4.5vw, 4rem);
+      align-items: center;
+    }
+
+    .hero__title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.15rem, 1.55rem + 2.75vw, 3.85rem);
+      font-weight: 500;
+      line-height: 1.18;
+      letter-spacing: 0.06em;
+      margin: 0 0 1.15rem;
+      color: var(--ink-on-dark);
+    }
+
+    .hero__subtitle {
+      margin: 0 0 1.65rem;
+      font-size: clamp(0.98rem, 0.92rem + 0.3vw, 1.12rem);
+      color: var(--ink-on-dark-muted);
+      max-width: 44ch;
+    }
+
+    .hero__facts {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-top: 1px solid var(--line-dark);
+      border-bottom: 1px solid var(--line-dark);
+      margin-bottom: 1.85rem;
+    }
+
+    .hero__fact {
+      padding: 0.95rem 0;
+    }
+
+    .hero__fact:first-child {
+      padding-right: 1.15rem;
+      border-right: 1px solid var(--line-dark);
+    }
+
+    .hero__fact:last-child {
+      padding-left: 1.15rem;
+    }
+
+    .hero__fact-label {
+      display: block;
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      color: var(--accent-dark);
+      margin-bottom: 0.25rem;
+    }
+
+    .hero__fact-value {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--ink-on-dark);
+      line-height: 1.45;
+    }
+
+    .rating-stars {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      color: var(--accent-dark);
+    }
+
+    .hero__services {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      list-style: none;
+      margin: 0 0 1.9rem;
+      padding: 0;
+    }
+
+    .hero__services li {
+      padding: 0.35rem 0.78rem;
+      border: 1px solid var(--line-dark);
+      border-radius: var(--radius);
+      font-size: 0.84rem;
+      letter-spacing: 0.08em;
+      color: var(--ink-on-dark);
+      background-color: var(--bg-dark-elevated);
+    }
+
+    .hero__actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .hero__note {
+      margin: 1rem 0 0;
+      font-size: 0.82rem;
+      color: var(--ink-on-dark-muted);
+      letter-spacing: 0.04em;
+    }
+
+    /* Surface Light (Warm Ivory) */
+    .surface-light {
+      background-color: var(--bg-light);
+      color: var(--ink-on-light);
+    }
+
+    .section {
+      padding-block: var(--section-pad);
+    }
+
+    /* Services Matrix */
+    .service-matrix {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-top: 1px solid var(--line-light);
+      border-left: 1px solid var(--line-light);
+      margin-bottom: clamp(2.5rem, 5vw, 4rem);
+    }
+
+    .service-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: clamp(1.5rem, 3vw, 2.5rem);
+      background-color: var(--bg-light-card);
+      border-right: 1px solid var(--line-light);
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    .service-card__top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.15rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    .service-card__num {
+      font-family: var(--font-serif);
+      font-size: clamp(1.35rem, 1.1rem + 0.8vw, 1.85rem);
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      color: var(--accent-light);
+      line-height: 1;
+    }
+
+    .service-card__en {
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ink-on-light-muted);
+    }
+
+    .service-card__title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.35rem, 1.15rem + 0.7vw, 1.7rem);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      margin: 0 0 0.8rem;
+      color: var(--ink-on-light);
+    }
+
+    .service-card__desc {
+      margin: 0 0 1.25rem;
+      color: var(--ink-on-light-muted);
+    }
+
+    .service-card__points {
+      list-style: none;
+      margin: 0 0 1.5rem;
+      padding: 0;
+      display: grid;
+      gap: 0.45rem;
+      font-size: 0.9rem;
+      color: var(--ink-on-light);
+    }
+
+    .service-card__points li {
+      display: flex;
+      align-items: baseline;
+      gap: 0.65rem;
+    }
+
+    .service-card__points li::before {
+      content: "";
+      width: 10px;
+      height: 1px;
+      background-color: var(--accent-light);
+      transform: translateY(-4px);
+      flex-shrink: 0;
+    }
+
+    .service-card__foot {
+      padding-top: 0.95rem;
+      border-top: 1px solid var(--line-light);
+      font-size: 0.82rem;
+      letter-spacing: 0.06em;
+      color: var(--accent-light);
+      font-weight: 500;
+    }
+
+    .editorial-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(1.25rem, 3vw, 2.25rem);
+    }
+
+    /* Process 01-04 */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 1px solid var(--line-dark);
+      border-left: 1px solid var(--line-dark);
+    }
+
+    .process-step {
+      padding: clamp(1.4rem, 2.6vw, 2.15rem);
+      border-right: 1px solid var(--line-dark);
+      border-bottom: 1px solid var(--line-dark);
+      background-color: var(--bg-dark-elevated);
+      display: flex;
+      flex-direction: column;
+      gap: 0.95rem;
+    }
+
+    .process-step__index {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-variant-numeric: tabular-nums;
+      color: var(--accent-dark);
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .process-step__tag {
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-on-dark-muted);
+    }
+
+    .process-step__title {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      margin: 0;
+      color: var(--ink-on-dark);
+    }
+
+    .process-step__desc {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--ink-on-dark-muted);
+    }
+
+    /* Day / Night Interactive Showcase */
+    .lighting-section {
+      background-color: var(--bg-light-alt);
+      color: var(--ink-on-light);
+      border-top: 1px solid var(--line-light);
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    .lighting-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+      gap: clamp(1.75rem, 4vw, 3.5rem);
+      align-items: start;
+    }
+
+    .lighting-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .lighting-switch {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border: 1px solid var(--line-light-strong);
+      border-radius: var(--radius);
+      background-color: var(--bg-light-card);
+      overflow: hidden;
+    }
+
+    .lighting-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      min-height: 50px;
+      padding: 0.75rem 1rem;
+      border: 0;
+      background-color: transparent;
+      color: var(--ink-on-light);
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .lighting-btn + .lighting-btn {
+      border-left: 1px solid var(--line-light-strong);
+    }
+
+    .lighting-btn[aria-pressed="true"] {
+      background-color: var(--ink-on-light);
+      color: var(--bg-light);
+    }
+
+    .lighting-btn[aria-pressed="false"]:hover {
+      background-color: rgba(22, 23, 26, 0.06);
+    }
+
+    .lighting-detail-box {
+      padding: 1.35rem;
+      border: 1px solid var(--line-light);
+      background-color: var(--bg-light-card);
+      border-radius: var(--radius);
+    }
+
+    .lighting-detail-box__label {
+      display: block;
+      font-size: 0.74rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent-light);
+      margin-bottom: 0.45rem;
+      font-weight: 600;
+    }
+
+    .lighting-detail-box__title {
+      font-family: var(--font-serif);
+      font-size: 1.22rem;
+      font-weight: 600;
+      margin: 0 0 0.6rem;
+      color: var(--ink-on-light);
+    }
+
+    .lighting-detail-box__text {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--ink-on-light-muted);
+    }
+
+    .lighting-img[hidden] {
+      display: none;
+    }
+
+    /* FAQ Native Details */
+    .faq-list {
+      border-top: 1px solid var(--line-dark);
+      max-width: 920px;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .faq-item summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      min-height: 58px;
+      padding: 1.15rem 0;
+      cursor: pointer;
+      list-style: none;
+      font-family: var(--font-serif);
+      font-size: clamp(1.05rem, 0.98rem + 0.38vw, 1.26rem);
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--ink-on-dark);
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item__q {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 0.9rem;
+    }
+
+    .faq-item__num {
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.14em;
+      color: var(--accent-dark);
+      flex-shrink: 0;
+    }
+
+    .faq-item__icon {
+      position: relative;
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    .faq-item__icon::before,
+    .faq-item__icon::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      margin: auto;
+      background-color: var(--accent-dark);
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .faq-item__icon::before {
+      width: 16px;
+      height: 1px;
+    }
+
+    .faq-item__icon::after {
+      width: 1px;
+      height: 16px;
+    }
+
+    .faq-item[open] .faq-item__icon::after {
+      transform: rotate(90deg);
+      opacity: 0;
+    }
+
+    .faq-item__body {
+      padding: 0 0 1.4rem 2.35rem;
+      color: var(--ink-on-dark-muted);
+      max-width: 66ch;
+    }
+
+    .faq-item__body p {
+      margin: 0;
+    }
+
+    /* Visit / Store Info */
+    .visit-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: clamp(1.75rem, 4vw, 3.5rem);
+      align-items: stretch;
+    }
+
+    .visit-card {
+      padding: clamp(1.6rem, 3.5vw, 2.75rem);
+      border: 1px solid var(--line-light);
+      background-color: var(--bg-light-card);
+      border-radius: var(--radius);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.75rem;
+    }
+
+    .visit-dl {
+      margin: 0;
+      display: grid;
+      gap: 1.15rem;
+    }
+
+    .visit-dl__row {
+      display: grid;
+      grid-template-columns: 112px minmax(0, 1fr);
+      gap: 0.75rem;
+      padding-bottom: 1.1rem;
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    .visit-dl__row:last-child {
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .visit-dl dt {
+      font-size: 0.8rem;
+      letter-spacing: 0.14em;
+      color: var(--accent-light);
+      font-weight: 600;
+    }
+
+    .visit-dl dd {
+      margin: 0;
+      color: var(--ink-on-light);
+      font-weight: 500;
+    }
+
+    .visit-aside {
+      padding: clamp(1.6rem, 3.5vw, 2.75rem);
+      background-color: var(--bg-dark);
+      color: var(--ink-on-dark);
+      border: 1px solid var(--line-dark-strong);
+      border-radius: var(--radius);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .visit-aside__title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.35rem, 1.1rem + 0.85vw, 1.85rem);
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      margin: 0 0 0.75rem;
+      color: var(--ink-on-dark);
+    }
+
+    .visit-aside__text {
+      margin: 0;
+      color: var(--ink-on-dark-muted);
+    }
+
+    .visit-aside__notice {
+      padding-top: 1.1rem;
+      border-top: 1px solid var(--line-dark);
+      font-size: 0.82rem;
+      color: var(--accent-dark);
+      letter-spacing: 0.04em;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: #0C0D0F;
+      border-top: 1px solid var(--line-dark);
+      padding-block: 2.5rem 4.75rem;
+      color: var(--ink-on-dark-muted);
+      font-size: 0.84rem;
+    }
+
+    .site-footer__inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1.5rem 2.5rem;
+    }
+
+    .site-footer__brand {
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      letter-spacing: 0.14em;
+      color: var(--ink-on-dark);
+      margin: 0 0 0.4rem;
+    }
+
+    .site-footer__disclaimer {
+      max-width: 60ch;
+      margin: 0;
+      line-height: 1.7;
+    }
+
+    .site-footer__meta {
+      margin: 0;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      color: var(--accent-dark);
+    }
+
+    /* Modern CSS Scroll-Driven Reveal Animation (Progressive Enhancement) */
+    @supports (animation-timeline: view()) {
+      @media (prefers-reduced-motion: no-preference) {
+        .reveal {
+          animation: editorial-reveal linear both;
+          animation-timeline: view();
+          animation-range: entry 0% cover 24%;
+        }
+
+        @keyframes editorial-reveal {
+          from {
+            opacity: 0;
+            transform: translateY(22px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1024px) {
+      .hero__grid,
+      .section-head,
+      .lighting-layout,
+      .visit-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 760px) {
+      :root {
+        --header-offset: 112px;
+      }
+
+      .site-header__inner {
+        flex-wrap: wrap;
+        gap: 0.35rem 0.75rem;
+        padding-block: 0.55rem;
+      }
+
+      .site-nav {
+        width: 100%;
+        justify-content: space-between;
+        border-top: 1px solid var(--line-dark);
+        padding-top: 0.25rem;
+      }
+
+      .site-nav__list {
+        gap: 0;
+      }
+
+      .site-nav__link {
+        padding: 0.5rem 0.52rem;
+        font-size: 0.82rem;
+        letter-spacing: 0.04em;
+      }
+
+      .site-nav__cta {
+        display: none;
+      }
+
+      .service-matrix,
+      .editorial-gallery,
+      .process-grid,
+      .hero__facts {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero__fact:first-child {
+        padding-right: 0;
+        border-right: 0;
+        border-bottom: 1px solid var(--line-dark);
+      }
+
+      .hero__fact:last-child {
+        padding-left: 0;
+      }
+
+      .visit-dl__row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0.25rem;
+      }
+
+      .faq-item__body {
+        padding-left: 0;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .site-nav__link {
+        padding: 0.5rem 0.4rem;
+        font-size: 0.78rem;
+      }
+
+      .hero__actions .btn {
+        width: 100%;
+      }
+
+      .proposal-watermark {
+        right: 0.5rem;
+        bottom: 0.5rem;
+        padding: 0.42rem 0.68rem;
+        font-size: 0.7rem;
+      }
+    }
+  </style>
+
+  <noscript>
+    <style>
+      .media-box--stage {
+        aspect-ratio: auto;
+        display: grid;
+        gap: 1px;
+        background-color: var(--line-light);
+      }
+
+      .lighting-img,
+      .lighting-img[hidden] {
+        display: block !important;
+        aspect-ratio: 16 / 10;
+      }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+  <div class="proposal-watermark" role="note" aria-label="提案樣板・AI示意圖">
+    提案樣板・AI示意圖
+  </div>
+
+  <div class="proposal-strip">
+    <div class="container proposal-strip__inner">
+      <span><strong>提案樣板聲明</strong>：本頁為視覺與版面設計提案，全站圖片皆為 AI 示意圖，非店家實拍。</span>
+      <span>價格與預約方式請洽店家</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand-link" href="#top" aria-label="千鶴車體洗車鍍膜 回到頁首">
+        <span class="brand-link__name">千鶴車體洗車鍍膜</span>
+        <span class="brand-link__sub">Kaohsiung Auto Detailing · Proposal</span>
+      </a>
+
+      <nav class="site-nav" aria-label="主導覽">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#services">服務項目</a></li>
+          <li><a class="site-nav__link" href="#process">工藝流程</a></li>
+          <li><a class="site-nav__link" href="#lighting">日夜光影</a></li>
+          <li><a class="site-nav__link" href="#faq">常見問題</a></li>
+          <li><a class="site-nav__link" href="#visit">到店資訊</a></li>
+        </ul>
+        <a class="site-nav__cta" href="#visit">到店位置</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="top" class="hero" aria-labelledby="hero-heading">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Kaohsiung Qianzhen · 提案樣板</p>
+          <h1 id="hero-heading" class="hero__title">千鶴車體<br>洗車鍍膜</h1>
+          <p class="hero__subtitle">
+            座落高雄市前鎮區民權二路，專注精緻洗車、車體鍍膜、漆面美容與內裝清潔，以細膩工序照顧日常與愛車光澤。
+          </p>
+
+          <div class="hero__facts">
+            <div class="hero__fact">
+              <span class="hero__fact-label">門市位置</span>
+              <span class="hero__fact-value">高雄市前鎮區民權二路352號</span>
+            </div>
+            <div class="hero__fact">
+              <span class="hero__fact-label">GOOGLE 顧客評價</span>
+              <span class="hero__fact-value">
+                <span class="rating-stars" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.3l-5.8 3.06 1.11-6.46-4.7-4.58 6.49-.94L12 2.5z"/></svg>
+                </span>
+                <span>5.0 星 · 117 則評論</span>
+              </span>
+            </div>
+          </div>
+
+          <ul class="hero__services" aria-label="主要服務項目">
+            <li>精緻洗車</li>
+            <li>車體鍍膜</li>
+            <li>漆面美容</li>
+            <li>內裝清潔</li>
+          </ul>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#visit">
+              <span>查看門市位置與洽詢資訊</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </a>
+            <a class="btn btn--ghost-dark" href="#services">瀏覽服務矩陣</a>
+          </div>
+
+          <p class="hero__note">價格與預約方式請洽店家。</p>
+        </div>
+
+        <figure class="media-frame">
+          <div class="media-box media-box--hero">
+            <img
+              src="img/hero.webp"
+              alt="AI 概念示意圖：室內洗車鍍膜工坊中呈現深邃光澤的車體漆面"
+              width="1600"
+              height="1000"
+              fetchpriority="high"
+              decoding="async"
+            >
+            <span class="media-tag" aria-hidden="true">提案樣板・AI示意圖</span>
+          </div>
+          <figcaption class="media-caption">
+            <span class="caption-badge">提案樣板・AI示意圖</span>
+            <span>車體洗護空間與光澤氛圍概念圖，僅供網站提案排版參考，非店家實拍。</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="services" class="section surface-light" aria-labelledby="services-heading">
+      <div class="container">
+        <header class="section-head reveal">
+          <div>
+            <p class="eyebrow">01 — Service Matrix</p>
+            <h2 id="services-heading" class="section-title">四大核心車體養護項目</h2>
+          </div>
+          <p class="section-lead">
+            依據日常清潔、漆面修飾與保護需求劃分四項基礎服務方向；實際施工內容、價格與預約方式請洽店家現場確認。
+          </p>
+        </header>
+
+        <div class="service-matrix">
+          <article class="service-card reveal">
+            <div>
+              <div class="service-card__top">
+                <span class="service-card__num">01</span>
+                <span class="service-card__en">Precision Wash</span>
+              </div>
+              <h3 class="service-card__title">精緻洗車</h3>
+              <p class="service-card__desc">
+                針對日常行駛累積的灰塵、泥沙與油膜進行分區沖洗與手洗泡沫清潔，減少細紋產生並維持車身潔淨。
+              </p>
+              <ul class="service-card__points">
+                <li>車身泡沫預洗與細緻手工清洗</li>
+                <li>輪圈、門縫與標誌周邊細部去汙</li>
+                <li>吹乾收水與基礎外觀整理</li>
+              </ul>
+            </div>
+            <div class="service-card__foot">價格與預約方式請洽店家</div>
+          </article>
+
+          <article class="service-card reveal">
+            <div>
+              <div class="service-card__top">
+                <span class="service-card__num">02</span>
+                <span class="service-card__en">Surface Coating</span>
+              </div>
+              <h3 class="service-card__title">車體鍍膜</h3>
+              <p class="service-card__desc">
+                在完成漆面深層潔淨與脫脂前置作業後，於車體表層均勻施作鍍膜保護層，提升潑水表現與日常洗車便利性。
+              </p>
+              <ul class="service-card__points">
+                <li>前置去鐵粉、柏油與漆面脫脂準備</li>
+                <li>分區均勻塗佈與下膜收光檢視</li>
+                <li>強化表層撥水感與色澤通透度</li>
+              </ul>
+            </div>
+            <div class="service-card__foot">價格與預約方式請洽店家</div>
+          </article>
+
+          <article class="service-card reveal">
+            <div>
+              <div class="service-card__top">
+                <span class="service-card__num">03</span>
+                <span class="service-card__en">Paint Correction</span>
+              </div>
+              <h3 class="service-card__title">漆面美容</h3>
+              <p class="service-card__desc">
+                檢視車漆表面的太陽紋、洗車細紋、輕微氧化與水漬痕跡，依車況進行細部研磨與拋光修飾，恢復清晰反射。
+              </p>
+              <ul class="service-card__points">
+                <li>多角度燈光檢視漆面細紋與霧化狀態</li>
+                <li>依漆面狀況調整拋光與整平工序</li>
+                <li>修飾漆面清晰度與鏡面層次</li>
+              </ul>
+            </div>
+            <div class="service-card__foot">價格與預約方式請洽店家</div>
+          </article>
+
+          <article class="service-card reveal">
+            <div>
+              <div class="service-card__top">
+                <span class="service-card__num">04</span>
+                <span class="service-card__en">Interior Care</span>
+              </div>
+              <h3 class="service-card__title">內裝清潔</h3>
+              <p class="service-card__desc">
+                整理座艙日常接觸區域，包含座椅、中控台、門板與地毯吸塵擦拭，維持車內清爽與舒適乘駕感受。
+              </p>
+              <ul class="service-card__points">
+                <li>地毯、縫隙與行李廂深層除塵</li>
+                <li>中控台、冷氣出風口與飾板細部擦拭</li>
+                <li>皮革與織布表面基礎清潔整理</li>
+              </ul>
+            </div>
+            <div class="service-card__foot">價格與預約方式請洽店家</div>
+          </article>
+        </div>
+
+        <div class="editorial-gallery">
+          <figure class="media-frame reveal">
+            <div class="media-box media-box--editorial">
+              <img
+                src="img/coating.webp"
+                alt="AI 概念示意圖：車體鍍膜施工與漆面光澤反射細節"
+                width="1200"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="media-tag" aria-hidden="true">提案樣板・AI示意圖</span>
+            </div>
+            <figcaption class="media-caption">
+              <span class="caption-badge">提案樣板・AI示意圖</span>
+              <span>車體鍍膜與表面撥水光澤示意畫面，非實際施工實拍。</span>
+            </figcaption>
+          </figure>
+
+          <figure class="media-frame reveal">
+            <div class="media-box media-box--editorial">
+              <img
+                src="img/detail.webp"
+                alt="AI 概念示意圖：漆面美容與車室細節整理意象"
+                width="1200"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="media-tag" aria-hidden="true">提案樣板・AI示意圖</span>
+            </div>
+            <figcaption class="media-caption">
+              <span class="caption-badge">提案樣板・AI示意圖</span>
+              <span>漆面修飾與細節養護意象示意，非店家現場實拍。</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section" aria-labelledby="process-heading">
+      <div class="container">
+        <header class="section-head reveal">
+          <div>
+            <p class="eyebrow">02 — Craft Workflow</p>
+            <h2 id="process-heading" class="section-title">四步驟標準化養護流程</h2>
+          </div>
+          <p class="section-lead">
+            每輛車的使用環境與漆面條件各不相同，從檢視溝通到完工核對，皆以清晰步驟循序進行。
+          </p>
+        </header>
+
+        <ol class="process-grid" style="list-style: none; margin: 0; padding: 0;">
+          <li class="process-step reveal">
+            <div class="process-step__index">
+              <span>01</span>
+              <span class="process-step__tag">Inspect</span>
+            </div>
+            <h3 class="process-step__title">車況檢視與溝通</h3>
+            <p class="process-step__desc">
+              先檢視全車漆面、細縫與內裝現況，了解車主平時停放環境與養護重點，共同確認適合的施作方向。
+            </p>
+          </li>
+
+          <li class="process-step reveal">
+            <div class="process-step__index">
+              <span>02</span>
+              <span class="process-step__tag">Purify</span>
+            </div>
+            <h3 class="process-step__title">預洗去汙與深層清潔</h3>
+            <p class="process-step__desc">
+              以溫和泡沫軟化表層附著物，分區清洗車身、輪拱與飾條縫隙，徹底清除油膜與雜質，為後續工序打底。
+            </p>
+          </li>
+
+          <li class="process-step reveal">
+            <div class="process-step__index">
+              <span>03</span>
+              <span class="process-step__tag">Refine</span>
+            </div>
+            <h3 class="process-step__title">漆面整平與細節修飾</h3>
+            <p class="process-step__desc">
+              依需求進行漆面細紋修飾、脫脂整理或內裝細部清理，針對燈具周邊與線條折角逐一照顧。
+            </p>
+          </li>
+
+          <li class="process-step reveal">
+            <div class="process-step__index">
+              <span>04</span>
+              <span class="process-step__tag">Finish</span>
+            </div>
+            <h3 class="process-step__title">保護施作與交車檢核</h3>
+            <p class="process-step__desc">
+              完成保護層塗佈與收光整理後，於均勻光源下巡檢全車外觀與內裝細節，並與車主一同確認交車狀態。
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="lighting" class="section surface-light lighting-section" aria-labelledby="lighting-heading">
+      <div class="container">
+        <header class="section-head reveal">
+          <div>
+            <p class="eyebrow">03 — Light &amp; Reflection</p>
+            <h2 id="lighting-heading" class="section-title">日夜光影呈現對照</h2>
+          </div>
+          <p class="section-lead">
+            切換日間自然光與夜間燈光示意圖，感受漆面在不同光線條件下的色澤通透度與反光層次。
+          </p>
+        </header>
+
+        <div class="lighting-layout">
+          <div class="lighting-controls reveal">
+            <div class="lighting-switch" role="group" aria-label="切換日夜光影示意圖">
+              <button
+                type="button"
+                id="btn-mode-day"
+                class="lighting-btn"
+                data-lighting-target="day"
+                aria-pressed="true"
+              >
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <circle cx="12" cy="12" r="4"/>
+                  <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+                </svg>
+                <span>日間自然光</span>
+              </button>
+
+              <button
+                type="button"
+                id="btn-mode-night"
+                class="lighting-btn"
+                data-lighting-target="night"
+                aria-pressed="false"
+              >
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+                </svg>
+                <span>夜間照明</span>
+              </button>
+            </div>
+
+            <div class="lighting-detail-box" aria-live="polite">
+              <span id="lighting-mode-label" class="lighting-detail-box__label">Daylight Study · 日間模式</span>
+              <h3 id="lighting-mode-title" class="lighting-detail-box__title">自然天光下的清透與線條感</h3>
+              <p id="lighting-mode-desc" class="lighting-detail-box__text">
+                在柔和日光照射下，潔淨且平整的漆面能呈現乾淨的車身折線與通透色澤；本畫面為提案樣板之 AI 示意圖，非實際完工實拍。
+              </p>
+            </div>
+
+            <noscript>
+              <p class="section-lead" style="font-size: 0.85rem;">
+                目前未啟用 JavaScript，右側已直接同時顯示日間與夜間兩張 AI 示意圖供檢視。
+              </p>
+            </noscript>
+          </div>
+
+          <figure class="media-frame reveal" id="lighting-stage" data-mode="day">
+            <div class="media-box media-box--stage">
+              <img
+                id="lighting-img-day"
+                class="lighting-img"
+                src="img/day.webp"
+                alt="AI 概念示意圖：日間自然光環境下的車體漆面光澤表現"
+                width="1600"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              >
+              <img
+                id="lighting-img-night"
+                class="lighting-img"
+                src="img/night.webp"
+                alt="AI 概念示意圖：夜間燈光環境下的車體漆面反射層次"
+                width="1600"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+                hidden
+              >
+              <span class="media-tag" aria-hidden="true">提案樣板・AI示意圖</span>
+            </div>
+            <figcaption class="media-caption">
+              <span class="caption-badge">提案樣板・AI示意圖</span>
+              <span id="lighting-caption-text" aria-live="polite">日間自然光示意— 呈現日光下漆面清透感，僅作提案視覺展示，非店家實拍。</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section" aria-labelledby="faq-heading">
+      <div class="container">
+        <header class="section-head reveal">
+          <div>
+            <p class="eyebrow">04 — Questions</p>
+            <h2 id="faq-heading" class="section-title">常見問題</h2>
+          </div>
+          <p class="section-lead">
+            整理初次接觸車體洗護、漆面美容與鍍膜時常見的基礎疑問；詳細服務規格、價格與預約方式請洽店家。
+          </p>
+        </header>
+
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary>
+              <span class="faq-item__q">
+                <span class="faq-item__num">01</span>
+                <span>服務價格與預約方式該如何確認？</span>
+              </span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__body">
+              <p>價格與預約方式請洽店家。不同車型尺碼與實際車況所需的清潔與整理工序各異，建議直接向門市人員確認最新資訊。</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>
+              <span class="faq-item__q">
+                <span class="faq-item__num">02</span>
+                <span>精緻洗車、漆面美容與車體鍍膜有什麼差別？</span>
+              </span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__body">
+              <p>精緻洗車著重日常清潔與去汙；漆面美容偏向檢視並修飾表面細紋與霧化狀態；車體鍍膜則是在完成前置潔淨後為車漆加上保護層。實際搭配方式、價格與預約方式請洽店家。</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>
+              <span class="faq-item__q">
+                <span class="faq-item__num">03</span>
+                <span>日常需要怎麼選擇適合自己的車體養護項目？</span>
+              </span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__body">
+              <p>可依平時停放環境（室內或室外）、行車頻率以及目前漆面與內裝的潔淨程度評估，到店現場檢視車況後再決定項目最為合適。價格與預約方式請洽店家。</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>
+              <span class="faq-item__q">
+                <span class="faq-item__num">04</span>
+                <span>本頁面展示的車輛照片是實際完工照片嗎？</span>
+              </span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__body">
+              <p>不是。本網站為「千鶴車體洗車鍍膜」之設計提案樣板，所有展示圖片皆為 AI 示意圖，僅供視覺風格與互動結構參考，並未冒充現場實拍案例。</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="section surface-light" aria-labelledby="visit-heading">
+      <div class="container">
+        <header class="section-head reveal">
+          <div>
+            <p class="eyebrow">05 — Visit Studio</p>
+            <h2 id="visit-heading" class="section-title">到店資訊與地圖指引</h2>
+          </div>
+          <p class="section-lead">
+            歡迎透過下方 Google 地圖連結查看千鶴車體洗車鍍膜門市位置與最新公開店家資訊。
+          </p>
+        </header>
+
+        <div class="visit-grid">
+          <div class="visit-card reveal">
+            <dl class="visit-dl">
+              <div class="visit-dl__row">
+                <dt>店家名稱</dt>
+                <dd>千鶴車體洗車鍍膜</dd>
+              </div>
+              <div class="visit-dl__row">
+                <dt>門市地址</dt>
+                <dd>高雄市前鎮區民權二路352號</dd>
+              </div>
+              <div class="visit-dl__row">
+                <dt>顧客口碑</dt>
+                <dd>Google 5.0 星（117 則評論）</dd>
+              </div>
+              <div class="visit-dl__row">
+                <dt>主要服務</dt>
+                <dd>精緻洗車、車體鍍膜、漆面美容、內裝清潔</dd>
+              </div>
+              <div class="visit-dl__row">
+                <dt>費用與預約</dt>
+                <dd>價格與預約方式請洽店家</dd>
+              </div>
+            </dl>
+
+            <div>
+              <a
+                class="btn btn--light-primary"
+                href="https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E9%B6%B4%E8%BB%8A%E9%AB%94%E6%B4%97%E8%BB%8A%E9%8D%8D%E8%86%9C"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M12 21s7-5.3 7-11a7 7 0 1 0-14 0c0 5.7 7 11 7 11z"/>
+                  <circle cx="12" cy="10" r="2.5"/>
+                </svg>
+                <span>在 Google 地圖搜尋千鶴車體洗車鍍膜</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="visit-aside reveal" aria-label="提案樣板說明">
+            <div>
+              <p class="eyebrow">Proposal Notice</p>
+              <h3 class="visit-aside__title">以現場溝通為準的安心養護</h3>
+              <p class="visit-aside__text">
+                本頁面不預設任何未經確認之方案細節，所有實際施作內容、價格與預約方式請洽店家。點擊左側按鈕即可前往 Google 地圖檢視門市位置與路線規劃。
+              </p>
+            </div>
+            <p class="visit-aside__notice">
+              提案樣板・AI示意圖｜本頁設定 noindex, nofollow，僅供網站視覺與功能提案使用。
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <p class="site-footer__brand">千鶴車體洗車鍍膜</p>
+        <p class="site-footer__disclaimer">
+          高雄市前鎮區民權二路352號｜本頁為網站設計提案樣板，站內全數影像皆為 AI 示意圖，非店家實拍。服務細節、價格與預約方式請洽店家。
+        </p>
+      </div>
+      <p class="site-footer__meta">提案樣板・AI示意圖</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const stage = document.getElementById("lighting-stage");
+      const dayImg = document.getElementById("lighting-img-day");
+      const nightImg = document.getElementById("lighting-img-night");
+      const modeLabel = document.getElementById("lighting-mode-label");
+      const modeTitle = document.getElementById("lighting-mode-title");
+      const modeDesc = document.getElementById("lighting-mode-desc");
+      const captionText = document.getElementById("lighting-caption-text");
+      const buttons = document.querySelectorAll("[data-lighting-target]");
+
+      if (!stage || !dayImg || !nightImg || !buttons.length) return;
+
+      const copyMap = {
+        day: {
+          label: "Daylight Study · 日間模式",
+          title: "自然天光下的清透與線條感",
+          desc: "在柔和日光照射下，潔淨且平整的漆面能呈現乾淨的車身折線與通透色澤；本畫面為提案樣板之 AI 示意圖，非實際完工實拍。",
+          caption: "日間自然光示意— 呈現日光下漆面清透感，僅作提案視覺展示，非店家實拍。"
+        },
+        night: {
+          label: "Night Light Study · 夜間模式",
+          title: "夜間燈光下的深邃反射層次",
+          desc: "在低光源與點狀燈光映照下，車身漆面的倒影邊界與深邃光澤更顯立體；本畫面為提案樣板之 AI 示意圖，非實際完工實拍。",
+          caption: "夜間照明示意— 呈現夜色燈影下的漆面反射層次，僅作提案視覺展示，非店家實拍。"
+        }
+      };
+
+      function setLightingMode(mode) {
+        const isNight = mode === "night";
+        const copy = isNight ? copyMap.night : copyMap.day;
+
+        stage.dataset.mode = isNight ? "night" : "day";
+        dayImg.hidden = isNight;
+        nightImg.hidden = !isNight;
+
+        buttons.forEach(function (btn) {
+          const active = btn.dataset.lightingTarget === (isNight ? "night" : "day");
+          btn.setAttribute("aria-pressed", String(active));
+        });
+
+        if (modeLabel) modeLabel.textContent = copy.label;
+        if (modeTitle) modeTitle.textContent = copy.title;
+        if (modeDesc) modeDesc.textContent = copy.desc;
+        if (captionText) captionText.textContent = copy.caption;
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          setLightingMode(btn.dataset.lightingTarget);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
