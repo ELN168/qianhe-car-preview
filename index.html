@@ -760,7 +760,7 @@
       display: grid;
       grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
       gap: clamp(1.75rem, 4vw, 3.5rem);
-      align-items: start;
+      align-items: stretch;
     }
 
     .lighting-controls {
@@ -809,6 +809,7 @@
     }
 
     .lighting-detail-box {
+      flex: 1;
       padding: 1.35rem;
       border: 1px solid var(--line-light);
       background-color: var(--bg-light-card);
@@ -846,7 +847,7 @@
     /* FAQ Native Details */
     .faq-list {
       border-top: 1px solid var(--line-dark);
-      max-width: 920px;
+      width: 100%;
     }
 
     .faq-item {
@@ -1293,10 +1294,8 @@
               fetchpriority="high"
               decoding="async"
             >
-            <span class="media-tag" aria-hidden="true">提案樣板・AI示意圖</span>
           </div>
           <figcaption class="media-caption">
-            <span class="caption-badge">提案樣板・AI示意圖</span>
             <span>車體洗護空間與光澤氛圍概念圖，僅供網站提案排版參考，非店家實拍。</span>
           </figcaption>
         </figure>
@@ -1404,10 +1403,8 @@
                 loading="lazy"
                 decoding="async"
               >
-              <span class="media-tag" aria-hidden="true">提案樣板・AI示意圖</span>
             </div>
             <figcaption class="media-caption">
-              <span class="caption-badge">提案樣板・AI示意圖</span>
               <span>車體鍍膜與表面撥水光澤示意畫面，非實際施工實拍。</span>
             </figcaption>
           </figure>
@@ -1422,10 +1419,8 @@
                 loading="lazy"
                 decoding="async"
               >
-              <span class="media-tag" aria-hidden="true">提案樣板・AI示意圖</span>
             </div>
             <figcaption class="media-caption">
-              <span class="caption-badge">提案樣板・AI示意圖</span>
               <span>漆面修飾與細節養護意象示意，非店家現場實拍。</span>
             </figcaption>
           </figure>
@@ -1557,7 +1552,7 @@
                 id="lighting-img-day"
                 class="lighting-img"
                 src="img/day.webp"
-                alt="AI 概念示意圖：日間自然光環境下的車體漆面光澤表現"
+                alt="AI 概念示意圖：明亮燈光下象牙白車體漆面光澤表現"
                 width="1600"
                 height="1000"
                 loading="lazy"
@@ -1567,18 +1562,16 @@
                 id="lighting-img-night"
                 class="lighting-img"
                 src="img/night.webp"
-                alt="AI 概念示意圖：夜間燈光環境下的車體漆面反射層次"
+                alt="AI 概念示意圖：夜間燈光下黑曜車體漆面反射層次"
                 width="1600"
                 height="1000"
                 loading="lazy"
                 decoding="async"
                 hidden
               >
-              <span class="media-tag" aria-hidden="true">提案樣板・AI示意圖</span>
             </div>
             <figcaption class="media-caption">
-              <span class="caption-badge">提案樣板・AI示意圖</span>
-              <span id="lighting-caption-text" aria-live="polite">日間自然光示意— 呈現日光下漆面清透感，僅作提案視覺展示，非店家實拍。</span>
+              <span id="lighting-caption-text" aria-live="polite">明亮光感示意— 呈現亮色漆面清透感，僅作提案視覺展示，非店家實拍。</span>
             </figcaption>
           </figure>
         </div>
@@ -1598,7 +1591,7 @@
         </header>
 
         <div class="faq-list">
-          <details class="faq-item reveal">
+          <details class="faq-item">
             <summary>
               <span class="faq-item__q">
                 <span class="faq-item__num">01</span>
@@ -1611,7 +1604,7 @@
             </div>
           </details>
 
-          <details class="faq-item reveal">
+          <details class="faq-item">
             <summary>
               <span class="faq-item__q">
                 <span class="faq-item__num">02</span>
@@ -1624,7 +1617,7 @@
             </div>
           </details>
 
-          <details class="faq-item reveal">
+          <details class="faq-item">
             <summary>
               <span class="faq-item__q">
                 <span class="faq-item__num">03</span>
@@ -1637,7 +1630,7 @@
             </div>
           </details>
 
-          <details class="faq-item reveal">
+          <details class="faq-item">
             <summary>
               <span class="faq-item__q">
                 <span class="faq-item__num">04</span>
@@ -1753,7 +1746,7 @@
           label: "Daylight Study · 日間模式",
           title: "自然天光下的清透與線條感",
           desc: "在柔和日光照射下，潔淨且平整的漆面能呈現乾淨的車身折線與通透色澤；本畫面為提案樣板之 AI 示意圖，非實際完工實拍。",
-          caption: "日間自然光示意— 呈現日光下漆面清透感，僅作提案視覺展示，非店家實拍。"
+          caption: "明亮光感示意— 呈現亮色漆面清透感，僅作提案視覺展示，非店家實拍。"
         },
         night: {
           label: "Night Light Study · 夜間模式",
